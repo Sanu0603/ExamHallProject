@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.streamlit/secrets.toml
+data/
+students.csv
+student_roster.csv
+students_roster.csv
+seating_chart.pdf
